@@ -11,6 +11,10 @@
 
 Shilpi Anand, Divya Aggarwal, Sahar Zaidi, Himani Kaushik, Irshad Ahmad, Debjani Mukherjee, Ghada Mohammed Koura, Emadeldin Mohammed Mukhtar, Nasrin Mansuri, Fuzail Ahmad, Ravi Shankar Reddy, Muhammad Sufyan (2025). "Estimation of cervicocephalic kinesthetic perception and its correlation with fall risk in adults with diabetes and without diabetes experiencing cervical pain: A comparative study". *PLOS One* 20(6): e0323457. DOI: [10.1371/journal.pone.0323457](https://doi.org/10.1371/journal.pone.0323457). Europe PMC: [PMC12161550](https://europepmc.org/article/PMC/PMC12161550).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper compares 30 adults with type 2 diabetes and cervical pain (experimental group) with 30 adults without diabetes and with cervical pain (control group) on the Head Repositioning Test (HRT: right and left side flexion, flexion, extension), the Berg Balance Scale (BBS) and the Neck Disability Index (NDI). It states "Sixty individuals, consisting of both genders, met the inclusion criteria" and "Data analysis was executed using SPSS 21.0 software and managed within an Excel spreadsheet" (both Methodology). The supporting file is listed as "S1 File Raw_Data_Cervicocephalic_Study." and the Data Availability statement reads "All relevant data are within the paper and its Supporting information files." Table 2 is captioned "Descriptive Analysis of Variables of Control and Experimental Group." and gives "Mean ± SD". No sentence mentions simulated, synthetic or generated values; the only mention of randomness is "lack of randomization" (Limitations & future suggestions).
@@ -193,7 +197,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This study was funded by the Deanship of Scientific Research, King Khalid University [CL/CO/E/2 to IA]."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
